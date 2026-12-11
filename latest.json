@@ -1,8 +1,8 @@
 {
   "packageName": "ua.codex.lvivlight",
-  "versionCode": 85,
-  "versionName": "1.81",
-  "releaseNotes": "Історія сповіщень для кожної локації з непрочитаними записами та повним текстом. Додано сповіщення про завершення аварійно-ремонтних робіт за прив’язаною адресою.",
-  "apkUrl": "https://github.com/godsmek/svitlo-lviv-releases/releases/download/v1.81/LvivLight.apk",
-  "sha256": "f1ffd52870835153f04f5775bb5bb080b52d7edfbc9ad03011b25b1b5a44d017"
+  "versionCode": 86,
+  "versionName": "1.82",
+  "releaseNotes": "Історія сповіщень показує загальну кількість записів і кількість нових. Стандартний час нагадування — 30 хв. Старі налаштування на 60 хв тепер використовують 30 хв.",
+  "apkUrl": "LvivLight.apk",
+  "sha256": "c7f317856d7cc0551ad9d0dea05851d3769c47e65827f8a6e0926a5cec48421a"
 }
