@@ -1,8 +1,8 @@
 {
   "packageName": "ua.codex.lvivlight",
-  "versionCode": 88,
-  "versionName": "1.84",
-  "releaseNotes": "Розширено адресні сповіщення про аварії. Якщо Львівобленерго тимчасово змінило чергу будинку, її видно у сповіщенні та на картці локації.",
+  "versionCode": 89,
+  "versionName": "1.85",
+  "releaseNotes": "Аварійні сповіщення показують підтверджену тимчасову чергу разом з основною чергою картки, навіть якщо черга змінилася раніше.",
   "apkUrl": "LvivLight.apk",
-  "sha256": "c29afb93cdb74119471ed27f66db8d6a2d676031b38643cffd18ea964527af32"
+  "sha256": "63063481adefe55bbbe26d7cdc0aca3fe1902b1eefe0ef8e52436698caee16dd"
 }
